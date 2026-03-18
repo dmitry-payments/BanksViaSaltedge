@@ -1,0 +1,7 @@
+{
+  "status": "threeds_required",
+  "system_order_ref": "order_3ds_123",
+  "amount": 1000,
+  "currency": "USD",
+  "threeds_url": "https://acs.test/redirect"
+}

@@ -1,0 +1,6 @@
+{
+  "amount": 1000,
+  "currency": "USD",
+  "card_token": "card_tok_123",
+  "token": "test_token"
+}
